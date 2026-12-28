@@ -39,8 +39,8 @@ modules:
       - rm -rf $FLATPAK_DEST/share/icons/hicolor/1024x1024  # max. size 512x512
     sources:
       - type: archive
-        url: https://static.blip.net/linux/blip-1.2.9-linux-amd64.tar.gz
-        sha256: 9309b9a8bc25f470eb26f8b3bc62d1e1780521b451d6f50e4b4c7b6923a91b1f
+        url: https://static.blip.net/linux/blip-1.2.10-linux-amd64.tar.gz
+        sha256: cffd152fa835ba4822ea3095091194ceeb152a4bc071341f07928a77c25e7922
         only-arches: [x86_64]
         x-checker-data:
           type: json
@@ -49,8 +49,8 @@ modules:
           url-query: .files["linux-amd64"].url
           is-main-source: true
       - type: archive
-        url: https://static.blip.net/linux/blip-1.2.9-linux-aarch64.tar.gz
-        sha256: b1199ef57658abe1361ac8c27a46040cd028a63f39ffb8478239b5c44e998ca7
+        url: https://static.blip.net/linux/blip-1.2.10-linux-aarch64.tar.gz
+        sha256: 667afc3b772de372b21a82dc58e9e7731b99c553c8db046b04cd12e1fbdc7870
         only-arches: [aarch64]
         x-checker-data:
           type: json
